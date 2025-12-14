@@ -1,5 +1,5 @@
 
-# 🇮🇳 MY Bharat Dashboard  
+# MY Bharat Dashboard  
 A Power BI dashboard showcasing key insights, analytics, and metrics for the Bharat dataset.  
 This project highlights strong capabilities in **Data Analytics, Data Modeling, Visualization, and DAX**.
 
